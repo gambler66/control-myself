@@ -1,0 +1,19 @@
+# 系统文件
+AppData/
+Desktop/
+Documents/
+Downloads/
+Music/
+Pictures/
+Videos/
+.ntuser*
+.ntuser.dat*
+
+# 应用配置
+.vscode/
+.idea/
+
+# 其他
+.git/
+.gitignore
+# README.md
